@@ -1,263 +1,245 @@
-# 🎮 TelePlay - Telegram Mini App Game
+# 🎮 TelePlay
 
-Una **Telegram Mini App** completa e moderna per gaming, tap-to-earn e arcade con integrazione TON wallet.
+**Mini App arcade per Telegram con tap-to-earn, giochi, missioni sociali, classifica e interfaccia wallet TON.**
 
-![Status](https://img.shields.io/badge/status-active-brightgreen) ![Version](https://img.shields.io/badge/version-1.0.0-blue) ![License](https://img.shields.io/badge/license-MIT-green)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Telegram](https://img.shields.io/badge/Telegram_Mini_App-26A5E4?logo=telegram&logoColor=white)
+![TON](https://img.shields.io/badge/TON-0098EA?logo=ton&logoColor=white)
 
----
+> **Stato:** progetto dimostrativo/frontend. Salute, attività e pagamenti blockchain sono simulati nel browser e non richiedono un backend reale.
 
-## ✨ Caratteristiche Principali
+## ✨ Funzionalità
 
-### 🎯 Tap-to-Earn
-- **Click sulla moneta TON** per guadagnare TeleCoins
-- **Sistema energia** con ricarica automatica (+3/s)
-- **Upgrade dinamici** del moltiplicatore con costi esponenziali
-- **Animazioni fluttuanti** per ogni tap con haptic feedback
+### 🪙 Tap-to-Earn
+- Tocca la moneta per guadagnare TeleCoin.
+- Energia limitata con ricarica automatica.
+- Moltiplicatore acquistabile con costi progressivi.
+- Feedback tattile e animazioni fluttuanti.
+- Saldo, energia, moltiplicatore e upgrade salvati nel browser.
 
-### 🕹️ TON Catcher Arcade
-- **Gioco in tempo reale** con Canvas HTML5
-- **Meccanica**: Raccogli monete azzurre, evita le bombe
-- **Controlli**: Touch/Mouse/Tastiera
-- **Difficoltà scalante** basata sul punteggio
-- **Sistema vite** con game over screen
-- **High score tracking** persistente
+### 🕹️ TON Catcher
+- Gioco arcade realizzato con Canvas HTML5.
+- Raccogli gemme blu ed evita le bombe.
+- Controlli touch, mouse e tastiera.
+- Vite, punteggio e velocità crescente.
+- Miglior punteggio persistente.
+- Bonus pari al 50% del punteggio al termine della partita.
 
-### 📋 Social Tasks (Compiti)
-- Missioni pre-configure con ricompense
-- Telegram Channel, Follow X, Referral
-- Sistema claim con toast notifications
-- Link referral personalizzato
+### 📋 Missioni sociali
+- Missioni per canale, account social e referral.
+- Ricompensa una tantum dopo il claim.
+- Notifiche toast e link referral personalizzato.
 
-### 🏆 Global Leaderboard
-- Classifica mock con top 5 player
-- Rank in tempo reale dell'utente
-- Tier system e badge verificati
+### 🏆 Classifica
+- Classifica demo con i primi cinque profili.
+- Posizione dell'utente e sistema dei tier.
+- Badge verificati nell'interfaccia.
 
-### 💼 TON Wallet Integration
-- Connetti/Disconnetti wallet
-- Visualizzazione indirizzo pubblico
-- Stima valore token reale-time ($TELE)
-- Airdrop placeholder (fine stagione)
+### 💼 Wallet
+- Stato connesso/disconnesso nell'interfaccia.
+- Indirizzo wallet fittizio di esempio.
+- Valore stimato di $TELE e USD.
+- Sezione airdrop preparata per future funzionalità.
 
-### 📱 Mobile-First Design
-- Fullscreen responsivo
-- Telegram WebApp SDK integration
-- Haptic feedback (vibrazione)
-- Safe area support
-- Zero scrollbar (custom)
+> Il pulsante wallet **non esegue una vera connessione Tonkeeper/MyTonWallet** e non firma né invia transazioni.
 
----
+## 🚀 Demo online
 
-## 🚀 Quick Start
+La demo è pubblicata tramite GitHub Pages:
 
-### Browser Locale
+**https://muradrulls-sys.github.io/TelePlayGo/**
+
+## 💻 Avvio locale
+
+Non sono necessarie installazioni o build: il progetto è composto da un unico file HTML.
+
 ```bash
-1. Clona il repo: git clone https://github.com/muradrulls-sys/TelePlayGo.git
-2. Apri index.html nel browser
-3. Inizia a cliccare! 🎯
+git clone https://github.com/muradrulls-sys/TelePlayGo.git
+cd TelePlayGo
 ```
 
-### GitHub Pages (Online) 🌐
-```
-https://muradrulls-sys.github.io/TelePlayGo/
-```
-**Accedi direttamente dal link sopra - nessun deployment necessario!**
+Apri `index.html` direttamente nel browser, oppure avvia un server locale:
 
-### Telegram Mini App (Produzione)
-Richiedi a Telegram il linking della mini app attraverso BotFather:
+```bash
+python -m http.server 8080
 ```
-/newapp
+
+Quindi visita:
+
+```text
+http://localhost:8080
+```
+
+## 📱 Configurazione Telegram Mini App
+
+1. Apri **@BotFather** in Telegram.
+2. Usa `/newapp` oppure `/myapps` sul bot esistente.
+3. Inserisci i dati dell'app:
+
+```text
 Nome: TelePlay
+Descrizione: Mini-game arcade su Telegram e rete TON
 URL: https://muradrulls-sys.github.io/TelePlayGo/
 ```
 
----
+4. Salva l'applicazione e verifica il funzionamento dentro Telegram.
 
-## 🎮 Come Giocare
+> Per pubblicare, GitHub Pages deve essere configurato sul branch `main` dalla cartella `/ (root)` nelle impostazioni del repository.
 
-### Tab 1: **Clicca** 🖱️
-- Tocca la moneta azzurra grande
-- Guadagna +1 TeleCoins per tap (aumentabile con upgrade)
-- L'energia si ricarica da sola ogni 3 secondi
-- Usa i TeleCoins per potenziare il moltiplicatore
+## 🎮 Utilizzo
 
-### Tab 2: **Giochi** 🎯
-- **TON Catcher**: Prendi le gemme, evita le bombe
-- Aumenta il punteggio = aumenta la velocità
-- Finisci il gioco e ricevi il 50% del punteggio come bonus
-- Competi per il high score
+### Clicca
+Tocca la moneta TON per accumulare TeleCoin. Quando l'energia è esaurita attendi la ricarica o acquista/raccogli eventuali bonus disponibili nell'interfaccia.
 
-### Tab 3: **Compiti** 📝
-- Completa 3 missioni sociali (una volta sola)
-- Ricevi ricompense istantanee (+10k, +5k, +25k TC)
-- Copia il link referral e condividi con amici
-- Guadagna il 10% sui click degli amici
+### Giochi
+Gioca a **TON Catcher**: usa swipe, mouse o frecce per muovere il personaggio. Raccogli gli elementi azzurri e evita le bombe. Al termine ricevi il bonus previsto dal punteggio.
 
-### Tab 4: **Classifica** 🏅
-- Vedi i top 5 player mondiali
-- Scopri il tuo rank e il tuo tier
-- La classifica si aggiorna in tempo reale
+### Compiti
+Completa le missioni sociali una volta sola e premi **Claim** per ricevere la ricompensa. Il link referral può essere copiato e condiviso.
 
-### Tab 5: **Wallet** 💳
-- Connetti un wallet TON (Tonkeeper, MyTonWallet)
-- Visualizza il controvalore stimato in $TELE e USD
-- Airdrop ufficiale disponibile a fine stagione
+### Classifica
+Consulta i profili della classifica dimostrativa e la tua posizione simulata.
 
----
+### Wallet
+Visualizza lo stato della demo wallet e il valore stimato. Nessun token reale viene acquistato o trasferito.
 
-## 💾 Dati Persistenti
+## 💾 Persistenza dati
 
-Tutti i dati vengono salvati automaticamente in **localStorage**:
-```javascript
+I dati vengono salvati in `localStorage` con la chiave definita dall'applicazione. Le informazioni tipicamente includono:
+
+```js
 {
-  balance: 500,           // Saldo TeleCoins
-  multiplier: 1,          // Moltiplicatore tap
-  energy: 1000,           // Energia corrente
-  highScore: 0,           // Miglior punteggio arcade
-  walletConnected: false, // Stato wallet
-  tasksCompleted: {...}   // Compiti completati
+  balance: 500,
+  multiplier: 1,
+  energy: 1000,
+  maxEnergy: 1000,
+  upgradeCost: 250,
+  highScore: 0,
+  walletConnected: false,
+  tasksCompleted: {}
 }
 ```
 
-**Svuota i dati**: Apri DevTools (F12) → Application → Clear All → Ricarica
+Per reimpostare il gioco: apri gli strumenti sviluppatore del browser, vai alla sezione **Application/Storage**, cancella i dati locali del sito e ricarica la pagina.
 
----
+## 🗂️ Struttura progetto
 
-## 🛠️ Stack Tecnologico
-
-| Tecnologia | Uso |
-|-----------|-----|
-| **HTML5** | Struttura markup |
-| **Tailwind CSS** | Styling utility-first |
-| **Vanilla JavaScript** | Logica core + game engine |
-| **Canvas API** | Rendering gioco arcade |
-| **Telegram WebApp SDK** | Integrazione mini app |
-| **FontAwesome 6.4** | Icone vettoriali |
-
----
-
-## 📊 Architettura del Codice
-
-```
-index.html
-├── HEAD (Meta, SDK, CSS)
-├── BODY
-│   ├── Sandbox Banner (prova mode)
-│   ├── Header (User Info + Balance)
-│   ├── Main Container
-│   │   ├── View 1: Tap-to-Earn
-│   │   ├── View 2: Arcade Games
-│   │   ├── View 3: Social Tasks
-│   │   ├── View 4: Leaderboard
-│   │   └── View 5: Wallet
-│   ├── Toast Notifications
-│   ├── Navigation Bar (Bottom)
-│   └── SCRIPT (Game Logic)
+```text
+TelePlayGo/
+├── index.html   # Interfaccia, stili e logica applicativa
+└── README.md    # Documentazione del progetto
 ```
 
-### State Management
-```javascript
-const DEFAULT_STATE = {
-  balance,        // Numero principale
-  multiplier,     // Fattore moltiplicatore
-  energy,         // Risorsa limitata
-  maxEnergy,      // Capacità massima
-  upgradeCost,    // Costo dinamico
-  highScore,      // Persistente
-  walletConnected,// Boolean
-  tasksCompleted  // Object flags
-};
+## 🛠️ Stack tecnico
+
+| Tecnologia | Utilizzo |
+|---|---|
+| HTML5 | Struttura dell'app |
+| Tailwind CSS | Utility e layout responsive |
+| JavaScript vanilla | Stato, interazioni e logica |
+| Canvas API | Rendering di TON Catcher |
+| Telegram WebApp SDK | Informazioni utente e temi Telegram |
+| Font Awesome | Icone |
+| Google Fonts / Outfit | Tipografia |
+| localStorage | Persistenza lato browser |
+
+## 🧱 Architettura
+
+Tutto il codice dell'applicazione è contenuto in `index.html`:
+
+```text
+<head>
+├── Meta viewport e tema
+├── Telegram WebApp SDK
+├── Tailwind CSS
+├── Font Awesome e Google Fonts
+└── Stili personalizzati
+
+<body>
+├── Header e saldo
+├── Viste dell'applicazione
+│   ├── Clicca
+│   ├── Giochi
+│   ├── Compiti
+│   ├── Classifica
+│   └── Wallet
+├── Navigazione inferiore
+├── Toast notifications
+└── Script applicativo
 ```
 
----
+## 📱 Compatibilità
 
-## 🎨 Design System
+- Browser moderni desktop e mobile.
+- Telegram WebView su Android e iOS.
+- Touch, mouse e tastiera.
+- Orientamento verticale ottimizzato.
+- Safe area per dispositivi con notch.
 
-### Colori
-- **Primario TON**: `#0098ea` (azzurro TON)
-- **Background**: `#0b141a` (deep navy)
-- **Border**: `#23394f` (muted blue-gray)
-- **Success**: `#22c55e` (green)
-- **Error**: `#ef4444` (red)
+## 🔒 Privacy e sicurezza
 
-### Tipografia
-```css
-font-family: 'Outfit', sans-serif;
-weights: 300, 400, 600, 700, 800;
+- Nessun server di progetto incluso.
+- Nessun dato personale inviato dalla demo.
+- I dati vengono conservati soltanto nel browser dell'utente.
+- Le missioni, i profili, il wallet e i pagamenti sono contenuti dimostrativi.
+- Non inserire seed phrase, chiavi private o credenziali reali nell'app.
+
+## 🧪 Sviluppo
+
+La modifica principale avviene nel file `index.html`. Dopo aver modificato il file:
+
+1. Verifica l'interfaccia in un browser mobile responsive.
+2. Testa navigazione, tap, energia e upgrade.
+3. Gioca una partita di TON Catcher.
+4. Verifica persistenza e reset di `localStorage`.
+5. Apri la pagina in Telegram attraverso la Mini App configurata.
+
+## 🗺️ Roadmap
+
+- [ ] Backend per dati e classifiche persistenti
+- [ ] Autenticazione Telegram reale
+- [ ] Integrazione wallet TON e firma delle transazioni
+- [ ] Missioni giornaliere e streak
+- [ ] Sistema achievement
+- [ ] Profilo utente e lista amici
+- [ ] Più giochi arcade
+- [ ] Notifiche Telegram
+- [ ] Analytics privacy-first
+
+## 🤝 Contribuire
+
+1. Fai un fork del repository.
+2. Crea un branch descrittivo:
+
+```bash
+git switch -c feature/nome-funzionalita
 ```
 
-### Animazioni
-- **Tap Bubbles**: `cubic-bezier(0.18, 0.89, 0.32, 1.28)` - snappy
-- **Pulse Soft**: 2s infinite ease-in-out
-- **Float & Fade**: 0.8s per bubble
+3. Applica le modifiche e testale su desktop e mobile.
+4. Apri una Pull Request descrivendo cosa è stato modificato.
 
----
+Puoi anche aprire una Issue per segnalare bug o proporre miglioramenti.
 
-## 🔧 Performance Optimization
+## 📄 Licenza
 
-✅ **Debounced energy regen** - `setInterval` ogni 1s  
-✅ **Lazy canvas rendering** - Solo items attivi  
-✅ **Passive event listeners** - Touch ottimizzato  
-✅ **Hardware-accelerated blur** - `backdrop-filter` su GPU  
-✅ **No heavy DOM queries** - Elementi cached  
-✅ **Minimal repaints** - Intelligente state sync  
+Questo repository non contiene una licenza dichiarata nella radice del progetto.
 
----
+Prima di riutilizzare, distribuire o pubblicare il codice, definisci una licenza appropriata (ad esempio MIT) o contatta l'autore.
 
-## 🌐 Browser Support
+## 👤 Autore
 
-| Browser | Versione | Status |
-|---------|----------|--------|
-| **Chrome** | 90+ | ✅ Full Support |
-| **Firefox** | 88+ | ✅ Full Support |
-| **Safari** | 14+ | ✅ Full Support |
-| **Telegram** | Any | ✅ Optimized |
-| **Mobile** | iOS 12+ | ✅ Full Touch Support |
+**muradrulls-sys**
 
----
+- GitHub: [@muradrulls-sys](https://github.com/muradrulls-sys)
+- Repository: [muradrulls-sys/TelePlayGo](https://github.com/muradrulls-sys/TelePlayGo)
 
-## 📝 Configurazione Telegram
+## 💬 Supporto
 
-### Per integrazione BotFather:
-```
-Nome Mini App: TelePlay
-URL: https://muradrulls-sys.github.io/TelePlayGo/
-Descrizione: Gaming Platform su TON Network
-```
+Per problemi o richieste di funzionalità:
 
----
+- [Apri una Issue](https://github.com/muradrulls-sys/TelePlayGo/issues)
+- Segnala i passaggi per riprodurre il problema
+- Indica browser, versione Telegram e modello del dispositivo
 
-## 🚀 Future Roadmap
-
-- [ ] **Backend API** - Multiplayer leaderboard real-time
-- [ ] **TON Transactions** - Veri pagamenti blockchain
-- [ ] **More Games** - TON Lander 3D, Asteroid Shooter
-- [ ] **Daily Quest** - Missioni giornaliere
-- [ ] **Achievement System** - Badge e trofei
-- [ ] **Push Notifications** - Telegram Bot alerts
-- [ ] **Analytics** - Engagement tracking
-- [ ] **Social Features** - Friends list, gifting
-
----
-
-## 📜 License
-
-MIT © 2026 **muradrulls-sys**
-
----
-
-## 👨‍💻 Author
-
-**muradrulls-sys** - Telegram Mini App Developer  
-🔗 GitHub: [@muradrulls-sys](https://github.com/muradrulls-sys)
-
----
-
-## 💬 Supporto & Feedback
-
-📧 Apri una **Issue** nel repo  
-💡 Suggerisci miglioramenti con **Discussions**
-
----
-
-**Buon gaming! 🚀🎮**
+**Buon gaming! 🚀**
