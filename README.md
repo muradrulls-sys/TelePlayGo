@@ -35,6 +35,7 @@
 - Lettura del saldo on-chain del Jetton TELE configurato.
 - La demo non distribuisce token e non firma transazioni di trasferimento.
 - Mai inserire seed phrase o chiavi private nell'app.
+- Guida nel gioco per wallet Testnet e faucet di TON di prova.
 
 ## 🚀 Demo online
 
@@ -94,6 +95,8 @@ Ritira il bonus giornaliero e completa le missioni di tap e partite. Le ricompen
 
 ### Saldo Jetton
 Collega un wallet compatibile con TON Testnet per leggere il saldo TELE on-chain. La connessione è di sola lettura: non vengono richieste firme o seed phrase. Dopo aver distribuito il Jetton, inserisci l'indirizzo del suo master contract in `token-config.js`. Il saldo non sarà disponibile finché questo indirizzo non è configurato.
+
+La guida **Come collegare un wallet Testnet** nell'interfaccia apre MyTonWallet e il faucet Testnet. Crea un wallet separato, seleziona Testnet nell'app wallet e poi riconnettilo a TelePlay. I TON del faucet sono solo per test e non hanno valore reale.
 
 ## 💾 Persistenza dati
 
